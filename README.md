@@ -106,6 +106,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/sahyadri551/Github_Codes/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/sahyadri551/Github_Codes/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1872-stone-game-viii](https://github.com/sahyadri551/Github_Codes/tree/master/1872-stone-game-viii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sahyadri551/Github_Codes/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sahyadri551/Github_Codes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sahyadri551/Github_Codes/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sahyadri551/Github_Codes/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -227,6 +228,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sahyadri551/Github_Codes/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sahyadri551/Github_Codes/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahyadri551/Github_Codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/sahyadri551/Github_Codes/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sahyadri551/Github_Codes/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sahyadri551/Github_Codes/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/sahyadri551/Github_Codes/tree/master/2301-match-substring-after-replacement) |
