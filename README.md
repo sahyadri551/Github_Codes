@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sahyadri551/Github_Codes/tree/master/0015-3sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sahyadri551/Github_Codes/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sahyadri551/Github_Codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0835-image-overlap](https://github.com/sahyadri551/Github_Codes/tree/master/0835-image-overlap) |
@@ -311,6 +312,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sahyadri551/Github_Codes/tree/master/0015-3sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sahyadri551/Github_Codes/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sahyadri551/Github_Codes/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/sahyadri551/Github_Codes/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -330,6 +332,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sahyadri551/Github_Codes/tree/master/0015-3sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sahyadri551/Github_Codes/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/sahyadri551/Github_Codes/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/sahyadri551/Github_Codes/tree/master/1202-smallest-string-with-swaps) |
