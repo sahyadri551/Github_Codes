@@ -391,6 +391,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/sahyadri551/Github_Codes/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/sahyadri551/Github_Codes/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sahyadri551/Github_Codes/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sahyadri551/Github_Codes/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -595,4 +596,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sahyadri551/Github_Codes/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sahyadri551/Github_Codes/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
